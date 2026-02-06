@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .box{
+            border:2px dotted plum;
+            width: 200px;
+        }
+        /* .ring{
+            position:relative;
+            top: 50px;;
+        } */
+        .dummy{
+            border: 1px solid red;
+            height: 200px;
+           width: 200px;
+        }
+        .another{
+            border: 1px solid blue;
+            height: 200px;
+           width: 200px;
+        }
+        /* .ring{
+            position: sticky;
+            top: 0px;
+        } */
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css position</title>
+</head>
+<body>
+    <h3>CSS position</h3>
+    <ol> 
+        <!-- Flow related -->
+        <li>static</li>
+        <li>Relative:eita use korle position opor nich left right kora jabe but jeita actual 
+            jaiga oita onno kew nite parbena .mane oita dokhol ai thakbe aikhetre akjone relative a 
+            koik px nora chora korbe
+        </li>
+        <li>Absollute:ai khetre position thakena.narachara korle sore jabe
+            and er position onnojon niye nibe.jar position absolute dibo 
+            tar parent container er position dewa  thakle oitar hiishebe norbe otherwise akdom main website er hisebe norbe
+        </li>
+        <!-- scroll related -->
+        <li>Fixed:sticky er  moto nut different holo aitate jeikhane fixed korbo jotoi scroll kori oita oikhane fixed e thakbe container er vitore baire doesnot matter</li>
+        <li>Sticky:position sticky dile and ar kono kisu na dile scroll korle oita age jekhane silo oikhane atke thake .but jdi bole dei kothai stick hbe jmn 
+            top:0px te how then ami jake sticky korbo ta jei container ba parent er undr a thakbe tar vitor scroll korte thakle oita top:0px te atke thakbe but jdi scroll kore oi container er baire chole jai tahole oita 
+            scroll hoye jabe</li>
+    </ol>
+    <div class="swim-container">
+        <div class="box boy"><img src="pseudo-position/swim/boy.svg" alt=""></div>
+        <div class="box ring"><img src="pseudo-position/swim/ring.svg" alt=""></div>
+        <div class="box water"><img src="pseudo-position/swim/water.svg" alt=""></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+    </div>
+    <div class="another"></div>
+    <div class="another"></div>
+    <div class="another"></div>
+    <div class="another"></div>
+    <div class="another"></div>
+</body>
+</html>
